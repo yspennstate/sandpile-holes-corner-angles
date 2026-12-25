@@ -1,5 +1,7 @@
 # Corner angles of sandpile aggregates on a background of holes
 
+Zenodo: [doi:10.5281/zenodo.24069934](https://doi.org/10.5281/zenodo.24069934) (all versions).
+
 Companion material for the paper of the same title (Y. Shmalo, October 2026). [Read the paper](paper/main.pdf).
 
 Start the abelian sandpile on ℤ² with n chips at the origin, on a background in which every site absorbs the first H
